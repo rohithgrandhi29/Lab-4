@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Campus Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            🎓 Smart Campus
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#events">Events</a>
+            <a href="#clubs">Clubs</a>
+            <a href="#announcements">Announcements</a>
+            <a href="#services">Services</a>
+        </nav>
+
+        <button id="themeToggle" class="theme-btn" aria-label="Switch to dark mode">
+            🌙 Dark Mode
+        </button>
+    </header>
+
+    <!-- Main Section -->
+    <main class="container" id="home">
+
+        <section class="welcome">
+            <h1>Smart Campus Dashboard</h1>
+            <p>Welcome! Stay updated with everything happening on campus.</p>
+        </section>
+
+        <!-- Dashboard Cards -->
+        <section class="dashboard">
+
+            <!-- Campus Events -->
+            <article class="card" id="events">
+                <div class="card-icon">📅</div>
+                <h2>Campus Events</h2>
+                <p>Explore upcoming college events and activities.</p>
+
+                <ul>
+                    <li>Technical Fest - December 10</li>
+                    <li>Sports Meet - December 15</li>
+                    <li>Cultural Fest - December 20</li>
+                </ul>
+
+                <button class="card-btn">View Events</button>
+            </article>
+
+            <!-- Student Clubs -->
+            <article class="card" id="clubs">
+                <div class="card-icon">👥</div>
+                <h2>Student Clubs</h2>
+                <p>Join clubs and develop your skills.</p>
+
+                <ul>
+                    <li>Coding Club</li>
+                    <li>Robotics Club</li>
+                    <li>Photography Club</li>
+                </ul>
+
+                <button class="card-btn">Explore Clubs</button>
+            </article>
+
+            <!-- Announcements -->
+            <article class="card" id="announcements">
+                <div class="card-icon">📢</div>
+                <h2>Announcements</h2>
+                <p>Get the latest college announcements.</p>
+
+                <ul>
+                    <li>Semester Exams Schedule Released</li>
+                    <li>Registration Open for Hackathon</li>
+                    <li>Library Timings Updated</li>
+                </ul>
+
+                <button class="card-btn">Read More</button>
+            </article>
+
+            <!-- Campus Services -->
+            <article class="card" id="services">
+                <div class="card-icon">🏫</div>
+                <h2>Campus Services</h2>
+                <p>Access important student services.</p>
+
+                <ul>
+                    <li>Library Services</li>
+                    <li>Hostel Facilities</li>
+                    <li>Transport Services</li>
+                </ul>
+
+                <button class="card-btn">View Services</button>
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Smart Campus Dashboard | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
